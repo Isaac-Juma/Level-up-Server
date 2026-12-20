@@ -1,21 +1,11 @@
-// User Controller Comunicates with Model to Handles Requests
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import User from '../models/User.js';
 import userGoals from '../models/userGoals.js';
 import { generateToken } from '../middleware/auth.js';
-
 /**
  * Action logic for user-related ops like: if user login do this, if user reg do this.
  * if user says get my profile, do this, etc.
- */
-
-
-
-
-
-
-/**
  * login flow with authentication and validation
  * generates a JWT token for the user upon successful login, which can be used for subsequent authenticated requests.
  * @param {*} req 

@@ -6,7 +6,6 @@ import {
 } from '../controllers/userController.js';
 
 // Routes Communicate with User Controller to Handle Requests
-
 import {
   getAllUsers,
   getUserById,
@@ -24,7 +23,7 @@ const router = express.Router();
  * ═══════════════════════════════════════════════════════════
  * USER ROUTES
  * ═══════════════════════════════════════════════════════════
- */
+*/
 
 /**
  * API URL LIST:
@@ -51,7 +50,6 @@ router.delete('/Users/:id', authenticateToken, deleteUser);
  * 
 */
 router.post('/usergoals', createUserGoals);
-
 
 /**
  * Get all users
@@ -98,5 +96,4 @@ router.put('/:id', updateUser);
  * DELETE /api/users/:id
  */
 router.delete('/:id', deleteUser);
-
 export default router;

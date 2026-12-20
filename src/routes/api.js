@@ -5,29 +5,22 @@ const router = express.Router();
 /**
  * API Routes
  * Login and Register endpoints will be added in the future when I implement authentication and user management.
- * 
-*/
-
-/**
  * Login Endpoint
  * Post /api/auth/login
  * Accepts email and password, returns JWT token if successful
  * This will be used by the frontend to authenticate users and protect routes that require authentication. 
  * The token will be stored in localStorage on the frontend and sent in the Authorization header for protected API requests.
- * 
  */
 router.post('/auth/login', )
 
 /**
  * SetGoals  Endpoint
  * GET /api/SetGoals
- */
-// start here: Create a form that allows users to set their goals and preferences, and then save that data to the database using the userGoalsModel. 
-
-/**
+ * start here: Create a form that allows users to set their goals and preferences, and then save that data to the database using the userGoalsModel. 
  * UserProfile Endpoint
  * GET /api/UserProfile
  */
+router.get('/auth/sample');
 
 /**
  * Health Check Endpoint
@@ -56,6 +49,7 @@ router.get('/', (req, res) => {
       health: '/api/health',
       documentation: 'See README.md for full API documentation',
     },
+    
   });
 });
 

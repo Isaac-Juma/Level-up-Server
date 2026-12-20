@@ -16,11 +16,11 @@ import mongoose from "mongoose";
 const userGoalsSchema = new mongoose.Schema(
 // .Schema = creates a new room in the apartment complex (database)
     {
-        // userId: {
-        //     type: mongoose.Schema.Types.ObjectId,
-        //     ref: 'User',
-        //     default: null,
-        // },
+        userId: {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: 'User',
+            default: null,
+        },
 
         Goal: {
             type: String,
@@ -36,15 +36,15 @@ const userGoalsSchema = new mongoose.Schema(
             type: Date,
             default: null,
         },
-
-
     },
+
     {
         timestamps: true, // Automatically add createdAt and updatedAt fields
     }
 );
 
-// Create and export the UserGoals model
+/**
+ * Create and export the UserGoals model
+ */
 const userGoals = mongoose.model('UserGoals', userGoalsSchema);
-
 export default userGoals;
