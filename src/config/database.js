@@ -1,5 +1,4 @@
 import mongoose from 'mongoose';
-
 /**
  * Connect to MongoDB database
  * Handles connection, errors, and disconnection

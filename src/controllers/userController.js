@@ -3,7 +3,7 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import User from '../models/User.js';
 import userGoals from '../models/userGoals.js';
-import { generateToken } from '../Auth/auth.js';
+import { generateToken } from '../middleware/auth.js';
 
 /**
  * Action logic for user-related ops like: if user login do this, if user reg do this.

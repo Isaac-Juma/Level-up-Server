@@ -1,6 +1,11 @@
-// Global error handling middleware
-// This catches errors from all routes and sends proper responses
-
+/**
+ * Global error handling middleware
+ * This catches errors from all routes and sends proper responses
+ * @param {*} err 
+ * @param {*} req 
+ * @param {*} res 
+ * @param {*} next 
+ */
 const errorHandler = (err, req, res, next) => {
   const status = err.status || err.statusCode || 500;
   const message = err.message || 'Internal Server Error';
@@ -15,5 +20,4 @@ const errorHandler = (err, req, res, next) => {
     ...(process.env.NODE_ENV === 'development' && { stack: err.stack }),
   });
 };
-
 export default errorHandler;

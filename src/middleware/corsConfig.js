@@ -1,8 +1,8 @@
 import cors from 'cors';
 
 /**
- * Configure CORS to allow requests from your frontend
- * When using ngrok, you'll need to update FRONTEND_URL or add the ngrok URL
+ * Configure CORS to allow requests from frontend
+ * When using ngrok, update FRONTEND_URL or add the ngrok URL
  */
 const corsConfig = cors({
   origin: (origin, callback) => {
