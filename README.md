@@ -1,13 +1,14 @@
-
+# This software is built to serve and help elevate the 
+# To run it just 
 Server
 |
-|————Src
+|————Src   # The main source folder that contains the system file
 |    |
 |    |———server.js  #Main Server entry point
 |    |
-|    |———auth
+|    |———auth       #middlewar security and authentications
 |    |
-|    |———config 
+|    |———config     #Database config for the whole system
 |    |
 |    |———controllers
 |    |   
