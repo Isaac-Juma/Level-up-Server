@@ -1,6 +1,8 @@
 # Dev Mood Server
 
-This software is built to serve and help elevate [describe your app's main purpose, e.g., daily habit tracking and personal goal management].
+This software is built # Dev Mood API
+A RESTful backend service that helps users track daily habits, monitor mood patterns, and manage personal goals.
+.
 
 ## Getting Started
 
@@ -37,3 +39,13 @@ Server/
 ├── package-lock.json       # Exact dependency version lockfile
 └── README.md               # Project documentation
 ```
+
+
+## API Endpoints
+
+| Method | Endpoint | Description | Auth Required |
+| :--- | :--- | :--- | :--- |
+| `POST` | `/api/auth/register` | Register a new user | No |
+| `POST` | `/api/auth/login` | Log in and receive a token | No |
+| `GET` | `/api/user-goals` | Get all goals for a user | Yes |
+| `POST` | `/api/user-goals` | Create a new goal | Yes |
