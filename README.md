@@ -1,6 +1,5 @@
 # Dev Mood Server
 
-This software is built # Dev Mood API
 A RESTful backend service that helps users track daily habits, monitor mood patterns, and manage personal goals.
 .
 
