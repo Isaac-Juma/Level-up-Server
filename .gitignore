@@ -33,3 +33,12 @@ build/
 
 # ngrok session files
 .ngrok*
+# Nuxt dev & production build outputs
+.nuxt/
+.output/
+.nitro/
+.cache/
+
+# Catch all environment variants (like .env.production)
+.env.*
+!.env.example

@@ -29,6 +29,7 @@ const userGoalsSchema = new mongoose.Schema(
 
         Reminder: {
             type: Date,
+            type: time,
             default: null,
         },
 

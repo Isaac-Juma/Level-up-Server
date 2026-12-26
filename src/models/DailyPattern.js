@@ -1,5 +1,6 @@
 class DailySystem 
 {
+    
     constructor(Goal, Reminder, Deadline) {
         this.Goal = Goal,
         this.Reminder = Reminder,
@@ -11,7 +12,7 @@ class DailySystem
         return (`Goal: ${this.Goal}`)
     };
 
-    createReminder () 
+    createDailyReminder () 
     {
         return `Time: ${this.Reminder}`
     };
