@@ -20,12 +20,9 @@ const __dirname = path.dirname(__filename);
 const app = express();
 
 /**
- * ═══════════════════════════════════════════════════════════
  * MIDDLEWARE SETUP
- * ═══════════════════════════════════════════════════════════
- */
-
-// Logger - logs all HTTP requests
+ * Logger - logs all HTTP requests
+*/
 app.use(logger);
 
 // CORS - allow requests from frontend
@@ -38,15 +35,11 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // use authentication middleware for protected routes
-
 app.use('/api/users', authenticateToken);
 
 /**
- * ═══════════════════════════════════════════════════════════
  * ROUTES
- * ═══════════════════════════════════════════════════════════
- */
-
+*/
 app.use(config.apiPrefix, apiRoutes);
 
 // Users API routes
@@ -54,14 +47,10 @@ app.use(`${config.apiPrefix}/users`, userRoutes);
 app.use(`/api/auth`, userRoutes); // For auth routes like register/login
 app.use(`/api/users`, userRoutes); // For user-related routes like get/update user
 
-
 /**
- * ═══════════════════════════════════════════════════════════
  * STATIC FILES & SPA ROUTING
- * ═══════════════════════════════════════════════════════════
- */
-
-// Serve static files from public folder (built Vue app)
+*  Serve static files from public folder (built Vue app)
+*/
 app.use(express.static(path.join(__dirname, '../Public')));
 
 // SPA fallback - serve index.html for all non-API routes
@@ -80,20 +69,14 @@ app.use((req, res) => {
 });
 
 /**
- * ═══════════════════════════════════════════════════════════
  * ERROR HANDLING
- * ═══════════════════════════════════════════════════════════
+ * Global error handler (must be last)
  */
-
-// Global error handler (must be last)
 app.use(errorHandler);
 
 /**
- * ═══════════════════════════════════════════════════════════
  * START SERVER
- * ═══════════════════════════════════════════════════════════
  */
-
 const startServer = async () => {
   try {
     // Connect to MongoDB first
@@ -145,6 +128,7 @@ const startServer = async () => {
       console.error('❌ Unhandled Rejection at:', promise, 'reason:', reason);
       process.exit(1);
     });
+    
   } catch (err) {
     console.error('❌ Failed to start server:', err);
     process.exit(1);

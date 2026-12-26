@@ -1,6 +1,5 @@
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
-
 /**
  * User Schema - defines the structure of user documents in MongoDB
  */
@@ -9,7 +8,6 @@ const userSchema = new mongoose.Schema(
     // User ID
     userId: {
       type: Number,
-
     },
 
     // Basic Information
@@ -41,14 +39,12 @@ const userSchema = new mongoose.Schema(
     avatarUrl: {
       type: String,
       required: false,
-
     },
 
     // Player Position 
     position: {
       type: Number,
       default: 100
-
     },
 
     // Game Profile Picture for the Dashboard
@@ -74,7 +70,6 @@ const userSchema = new mongoose.Schema(
     roles: {
       type: String,
       required: false
-
     },
 
     // Account Status
